@@ -1,0 +1,40 @@
+.group {
+  display: inline-flex;
+  align-items: center;
+  padding: 3px;
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border-strong);
+  border-radius: var(--radius-md);
+  gap: 2px;
+}
+
+.option {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: none;
+  background: transparent;
+  padding-block: 6px;
+  padding-inline: 10px;
+  border-radius: var(--radius-sm);
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.option:hover {
+  color: var(--color-text);
+  background-color: var(--color-surface-muted);
+}
+
+.active {
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
+
+.active:hover {
+  background-color: var(--color-primary-soft);
+  color: var(--color-primary);
+}
